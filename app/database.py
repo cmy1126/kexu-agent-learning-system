@@ -36,7 +36,7 @@ DATA_DIR = PROJECT_DIR / "data"
 DB_PATH = DATA_DIR / "ke-xu.sqlite3"
 DATA_DIR.mkdir(exist_ok=True)
 
-DATABASE_URL = os.environ.get("KEXU_DATABASE_URL", f"sqlite:///{DB_PATH.as_posix()}")
+DATABASE_URL = os.environ.get("KEXU_DATABASE_URL", "").strip() or f"sqlite:///{DB_PATH.as_posix()}"
 IS_MYSQL = DATABASE_URL.startswith("mysql")
 
 engine_kwargs: Dict[str, Any] = {"pool_pre_ping": True, "future": True}

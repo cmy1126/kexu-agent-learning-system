@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: kexu-agent-learning-system
+    runtime: docker
+    plan: starter
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    numInstances: 1
+    disk:
+      name: kexu-data
+      mountPath: /app/storage
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: KEXU_DATABASE_URL
+        value: sqlite:////app/storage/kexu.sqlite3
+      - key: KEXU_BOOTSTRAP_ADMIN_USERNAME
+        value: admin
+      - key: KEXU_BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: KEXU_BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: KEXU_WHISPER_BACKEND
+        value: api
+      - key: KEXU_WHISPER_MODEL
+        value: whisper-1
+      - key: KEXU_WHISPER_LANGUAGE
+        value: zh

@@ -1,0 +1,24 @@
+name: Deployment check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build production image
+        run: docker build --tag kexu:check .
+      - name: Verify cloud startup and persistence
+        run: >-
+          docker run --rm --entrypoint python
+          --mount type=bind,source="${{ github.workspace }}/tests",target=/app/tests,readonly
+          kexu:check -B tests/cloud_deploy.py

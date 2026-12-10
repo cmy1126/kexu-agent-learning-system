@@ -2,6 +2,12 @@
 
 这是一个可直接运行的课堂学习工作台。界面覆盖登录注册、课程总览、课堂资料、Agent Skills、生成记录和学习成果，后端使用 FastAPI + SQLAlchemy，默认数据保存在 SQLite，也支持切换到 MySQL。
 
+## 在线部署
+
+[一键部署到 Render](https://render.com/deploy?repo=https://github.com/cmy1126/kexu-agent-learning-system) · [部署与模型配置说明](deploy/README.md)
+
+Docker 将前后端一起部署，Render 自动提供 HTTPS 地址。配置包含付费实例和持久磁盘，费用由平台在创建时显示；需要你注册 Render 并确认。首次部署时填写管理员邮箱和初始密码，账号在服务对外开放前创建。
+
 ## 本地运行
 
 需要 Python 3.12 和 Node.js 20.19+ 或 22.12+。克隆仓库后，在项目目录执行：
