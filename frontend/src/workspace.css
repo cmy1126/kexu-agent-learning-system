@@ -1,0 +1,17 @@
+.vue-view-content { display: contents; }
+.error-banner { margin: 16px 39px 0; padding: 12px 16px; color: #8e403c; background: #fff1ef; border: 1px solid #f2d2ce; border-radius: 12px; }
+.course-menu { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; width: min(330px, calc(100vw - 50px)); padding: 10px; background: white; border: 1px solid #e8e8e8; border-radius: 16px; box-shadow: 0 15px 40px #26344b1a; }
+.workspace-switcher { position: relative; }
+.course-option { display: flex; width: 100%; padding: 11px; text-align: left; border: 0; background: transparent; border-radius: 10px; cursor: pointer; }
+.course-option.active, .course-option:hover { background: #f4f6fa; }
+.course-option-copy, .course-option-copy strong, .course-option-copy small { display: block; }
+.course-option-copy small, .activity-item > .text-button { margin-top: 4px; }
+.assistant-bubble { width: fit-content; max-width: 88%; margin: 7px 0; padding: 10px 13px; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 13px; background: #f1f3f8; }
+.assistant-bubble.user { margin-left: auto; color: white; background: #5457d8; }
+.transcript-output { max-height: 60vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.material-action { display: block; margin-top: 10px; padding: 7px 9px; color: #4848af; background: #f3f3ff; border: 0; border-radius: 7px; cursor: pointer; }
+.material-action:disabled { opacity: .6; cursor: wait; }
+.course-menu-header { padding: 8px 11px; font-size: 12px; color: #74798a; }
+.activity-item { gap: 12px; }
+.activity-item .text-button { margin-left: auto; }
+@media (max-width: 700px) { .error-banner { margin: 12px 16px 0; } }

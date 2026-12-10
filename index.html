@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="基于 Agent Skill 的课堂笔记生成系统" />
+    <link rel="icon" href="data:," />
+    <title>课序 · Agent Skill 课堂笔记</title>
+    <script>
+      if (window.location.hostname === 'localhost' && window.location.port === '4180') {
+        window.location.replace('http://localhost:4181/' + window.location.search + window.location.hash);
+      }
+    </script>
+    <link rel="stylesheet" href="/styles.css?v=0.9.0" />
+  </head>
+  <body>
+    <div id="app"><div class="empty-state" role="status">正在载入课程工作区…</div></div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/frontend/src/main.js"></script>
+  </body>
+</html>

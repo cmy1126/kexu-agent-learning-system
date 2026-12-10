@@ -1,0 +1,19 @@
+{
+  "name": "kexu-learning-workspace-frontend",
+  "private": true,
+  "version": "0.8.0",
+  "description": "Vue 3 view host and browser regression checks for 课序",
+  "scripts": {
+    "dev": "vite --open /",
+    "build": "vite build",
+    "test:frontend": "node tests/frontend_browser.mjs"
+  },
+  "dependencies": {
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.1",
+    "playwright-core": "1.58.2",
+    "vite": "7.3.8"
+  }
+}
